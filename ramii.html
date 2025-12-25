@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Attendance Tracker App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📋 Attendance Tracker</h1>
+
+<div class="form">
+    <input type="text" id="name" placeholder="Student Name">
+    <button onclick="markPresent()">Present</button>
+    <button onclick="markAbsent()">Absent</button>
+</div>
+
+<h2>Attendance Records</h2>
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Status</th>
+            <th>Date</th>
+        </tr>
+    </thead>
+    <tbody id="records"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
